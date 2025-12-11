@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop & Carousel</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="test1.css" />
+  </head>
+  <body>
+    <!-- ===== SHOP BY CATEGORY ===== -->
+    <section class="shop-by-category">
+      <h1>shop by category</h1>
+      <a href="#all" class="shop-all">shop all</a>
+      <div class="category-row">
+        <a href="#best-sellers" class="category-item">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0603/2741/t/158/assets/bc8f5759893e--dullness.svg?v=1688769855"
+            alt="Best Sellers"
+          />
+          <span>BEST SELLERS</span>
+        </a>
+        <a href="#new" class="category-item">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0603/2741/t/158/assets/8e876e7823cb--c572d1629929-shopping-bag.svg?v=1732221368"
+            alt="New"
+          />
+          <span>NEW</span>
+        </a>
+        <a href="#lip-makeup" class="category-item">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0603/2741/t/158/assets/96cccaee4cb6--03b3a5ebe1c1-cleansers-tonners-3-2.png?v=1741389316"
+            alt="Lip + Makeup"
+          />
+          <span>LIP + MAKEUP</span>
+        </a>
+        <a href="#cleansers" class="category-item">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0603/2741/t/158/assets/03b3a5ebe1c1--cleansers-tonners.svg?v=1646848098"
+            alt="Cleansers + Toners"
+          />
+          <span>CLEANSERS + TONERS</span>
+        </a>
+        <a href="#serums" class="category-item">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0603/2741/t/158/assets/ff1078ca3eca--serum.svg?v=1646848798"
+            alt="Serums"
+          />
+          <span>SERUMS</span>
+        </a>
+        <a href="#moisturizers" class="category-item">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0603/2741/t/158/assets/223c986af704--moisturizers-spf-1.svg?v=1652985879"
+            alt="Moisturizers"
+          />
+          <span>MOISTURIZERS</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== 3D PRODUCT CAROUSEL ===== -->
+    <div class="carousel-container">
+      <button id="prev" class="nav-btn">❮</button>
+      <button id="next" class="nav-btn">❯</button>
+      <div class="slider">
+        <!-- Example items; duplicate as needed -->
+        <div class="item">
+          <div class="badge-container"><span class="badge new">New</span></div>
+          <div class="image-area">
+            <img
+              src="https://www.cocokind.com/cdn/shop/files/1_Box_Transparent.png?v=1761663880"
+              alt="Product"
+            />
+          </div>
+          <div class="content">
+            <h3>jumbo ceramide barrier serum</h3>
+            <p class="subtitle">universal hydrating serum</p>
+            <div class="stars">★★★★★ <span>(2,241)</span></div>
+          </div>
+          <button class="add-to-cart">
+            <span>ADD TO CART</span><span>$25</span>
+          </button>
+        </div>
+        <div class="item">
+          <div class="badge-container">
+            <span class="badge limited">Limited Edition</span>
+          </div>
+          <div class="image-area">
+            <img
+              src="https://www.cocokind.com/cdn/shop/files/Let_it_Glow_TRANSPARENT.png?v=1761685012"
+              alt="Product"
+            />
+          </div>
+          <div class="content">
+            <h3>pouty & nice lip balm trio</h3>
+            <p class="subtitle">limited edition</p>
+            <div class="stars">★★★★☆ <span>(2)</span></div>
+          </div>
+          <div class="sold-out-bar">Sold Out - $25</div>
+        </div>
+        <!-- Card 3 -->
+        <div class="item">
+          <div class="badge-container">
+            <span class="badge best-seller">Best Seller</span>
+          </div>
+          <div class="image-area">
+            <img
+              src="https://www.cocokind.com/cdn/shop/files/transparent_8d56ba06-4f14-4512-b69a-96c2e7bb32d2.png?v=1764689396"
+              alt="Product"
+            />
+          </div>
+          <div class="content">
+            <h3>ceramide barrier serum</h3>
+            <p class="subtitle">Universal hydration serum</p>
+            <div class="stars">★★★★★ <span>(2,241)</span></div>
+          </div>
+          <button class="add-to-cart">
+            <span>ADD TO CART</span><span>$22</span>
+          </button>
+        </div>
+
+        <!-- Card 4 (with colors) -->
+        <div class="item">
+          <div class="badge-container">
+            <span class="badge best-seller">Best Seller</span>
+          </div>
+          <div class="image-area">
+            <img
+              src="https://www.cocokind.com/cdn/shop/products/resurrection-polypeptide-cream-621433.png?v=1762439944"
+              alt="Product"
+            />
+          </div>
+          <div class="content">
+            <h3>ceramide lip blur balm</h3>
+            <p class="subtitle">hydrating lip balm</p>
+            <div class="stars">★★★★★ <span>(581)</span></div>
+            <div class="colors">
+              <span class="dot" style="background: #800"></span>
+              <span class="dot" style="background: #d44"></span>
+              <span class="dot" style="background: #e88"></span>
+              <span class="dot" style="background: #fcc"></span>
+              <span class="dot" style="background: #522"></span>
+              <span class="dot" style="background: rgb(218, 227, 175)"></span>
+              <span class="dot" style="background: rgb(149, 93, 93)"></span>
+            </div>
+            <p class="small-text">be magnetic</p>
+          </div>
+          <button class="add-to-cart">
+            <span>ADD TO CART</span><span>$12</span>
+          </button>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="item">
+          <div class="badge-container">
+            <span class="badge best-seller">Best Seller</span>
+          </div>
+          <div class="image-area">
+            <img
+              src="https://www.cocokind.com/cdn/shop/files/revitalizing-eye-cream-755983.png?v=1762439592"
+              alt="Product"
+            />
+          </div>
+          <div class="content">
+            <h3>resurrection polypeptide cream</h3>
+            <p class="subtitle">firming rich moisturizer</p>
+            <div class="stars">★★★★☆ <span>(1,800)</span></div>
+          </div>
+          <button class="add-to-cart">
+            <span>ADD TO CART</span><span>$27</span>
+          </button>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="item">
+          <div class="badge-container"><span class="badge new">New</span></div>
+          <div class="image-area">
+            <img
+              src="https://www.cocokind.com/cdn/shop/files/electrolyte-water-cream_allure-best-of-beauty-award-1_bd271cb5-8dc6-4043-ad65-4547e57dacf0.png?v=1758077719"
+              alt="Product"
+            />
+          </div>
+          <div class="content">
+            <h3>radiance eye cream</h3>
+            <p class="subtitle">brightening eye treatment</p>
+            <div class="stars">★★★★★ <span>(10)</span></div>
+          </div>
+          <button class="add-to-cart">
+            <span>ADD TO CART</span><span>$18</span>
+          </button>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="item">
+          <div class="badge-container">
+            <span class="badge best-seller">Best Seller</span>
+          </div>
+          <div class="image-area">
+            <img
+              src="https://www.cocokind.com/cdn/shop/products/double-cleanse-duo-174770.png?v=1762439786"
+              alt="Product"
+            />
+          </div>
+          <div class="content">
+            <h3>mymatcha stick</h3>
+            <p class="subtitle">moisture stick</p>
+            <div class="stars">★★★★★ <span>(3,102)</span></div>
+          </div>
+          <button class="add-to-cart">
+            <span>ADD TO CART</span><span>$9</span>
+          </button>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="item">
+          <div class="badge-container"><span class="badge new">New</span></div>
+          <div class="image-area">
+            <img
+              src="https://www.cocokind.com/cdn/shop/files/1_Box_Transparent.png?v=1761663880"
+              alt="Product"
+            />
+          </div>
+          <div class="content">
+            <h3>oil to milk cleanser</h3>
+            <p class="subtitle">gentle makeup remover</p>
+            <div class="stars">★★★★☆ <span>(940)</span></div>
+          </div>
+          <button class="add-to-cart">
+            <span>ADD TO CART</span><span>$18</span>
+          </button>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="item">
+          <div class="badge-container">
+            <span class="badge limited">Limited</span>
+          </div>
+          <div class="image-area">
+            <img
+              src="https://www.cocokind.com/cdn/shop/files/1_Boxwithlip_Transparent_e1904ef4-562d-46d0-b293-7de51c6a488d.png?v=1761663913"
+              alt="Product"
+            />
+          </div>
+          <div class="content">
+            <h3>rosewater toner</h3>
+            <p class="subtitle">soothing spray</p>
+            <div class="stars">★★★★★ <span>(1,200)</span></div>
+          </div>
+          <button class="add-to-cart">
+            <span>ADD TO CART</span><span>$17</span>
+          </button>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="item">
+          <div class="badge-container">
+            <span class="badge best-seller">Best Seller</span>
+          </div>
+          <div class="image-area">
+            <img
+              src="https://www.cocokind.com/cdn/shop/files/revitalizing-eye-cream-755983.png?v=1762439592"
+              alt="Product"
+            />
+          </div>
+          <div class="content">
+            <h3>daily spf 32</h3>
+            <p class="subtitle">mineral sunscreen</p>
+            <div class="stars">★★★★☆ <span>(2,500)</span></div>
+          </div>
+          <button class="add-to-cart">
+            <span>ADD TO CART</span><span>$25</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>help</h3>
+          <a href="#">shipping + delivery faqs</a>
+          <a href="#">faq</a>
+          <a href="#">store locator</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>about</h3>
+          <a href="#">about us</a>
+          <a href="#">blog</a>
+          <a href="#">impact foundation</a>
+          <a href="#">transparency</a>
+          <a href="#">give 20%, get 20%</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>information</h3>
+          <a href="#">contact</a>
+          <a href="#">terms and conditions</a>
+          <a href="#">privacy policy</a>
+          <a href="#">satisfaction guarantee</a>
+        </div>
+      </div>
+
+      <!-- SOCIAL ICONS -->
+      <div class="footer-social">
+        <!-- Instagram -->
+        <a href="#" class="social-icon">
+          <svg
+            width="32"
+            height="32"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#1a1a1a"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.5" cy="6.5" r="1"></circle>
+          </svg>
+          <link
+            rel="c:\Users\satya\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\CBCCF404F52466BC599C6FB168C1F9F8\WhatsApp Image 2025-12-09 at 14.33.12_25ad3981.jpg href=style3.css"
+          />
+        </a>
+
+        <!-- TikTok -->
+        <a href="#" class="social-icon">
+          <svg width="32" height="32" viewBox="0 0 48 48" fill="#1a1a1a">
+            <path
+              d="M34 6c1 4 4 7 8 7v6c-4 0-7-1-10-3v14c0 7-6 12-13 12S6 37 6 30c0-7 6-12 13-12
+                         c1 0 2 0 3 1v6c-1-1-2-1-3-1c-3 0-6 3-6 6c0 4 3 6 6 6s6-2 6-6V6h8z"
+            ></path>
+          </svg>
+        </a>
+
+        <!-- Facebook -->
+        <a href="#" class="social-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="#1a1a1a">
+            <path
+              d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9a3.5 3.5 0 0 1 3.7-3.8
+                         c1 0 2 .1 2 .1v2.3h-1.2c-1.2 0-1.6.8-1.6 1.6v2h2.7l-.4 3h-2.3v7A10 10 0 0 0 22 12"
+            ></path>
+          </svg>
+        </a>
+
+        <!-- YouTube -->
+        <a href="#" class="social-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="#1a1a1a">
+            <path
+              d="M23 7s-.2-1.6-.8-2.3c-.7-.8-1.5-.8-1.8-.9C17.7 3.5 12 3.5 12 3.5s-5.7 0-8.4.3
+                         c-.3 0-1.1.1-1.8.9C1.2 5.4 1 7 1 7s-.2 1.8-.2 3.6v2.7C.8 15.2 1 17 1 17s.2 1.6.8 2.3
+                         c.7.8 1.5.8 1.8.9c2.7.3 8.4.3 8.4.3s5.7 0 8.4-.3c.3 0 1.1-.1 1.8-.9c.6-.7.8-2.3.8-2.3
+                         s.2-1.8.2-3.6V10.6C23.2 8.8 23 7 23 7zM10 15V9l5 3-5 3z"
+            ></path>
+          </svg>
+        </a>
+      </div>
+      <h2 class="footer-logo">cocokind</h2>
+      <p class="footer-bottom">
+        © 2025, cocokind | all pictures property of cocokind
+      </p>
+    </footer>
+
+    <script src="test1.js"></script>
+  </body>
+</html>
